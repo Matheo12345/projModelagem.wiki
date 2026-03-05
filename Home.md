@@ -1,9 +1,14 @@
-
 # Proj-modelagem-de-software
-## Projeto 1 - Diagrama de Casos de Uso ##
 
-<img width="5552" height="3532" alt="image" src="https://github.com/user-attachments/assets/5c6e81c2-925f-4cde-a084-feee648a2f33" />
+---
 
+# Projeto 1 - Diagrama de Casos de Uso
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5c6e81c2-925f-4cde-a084-feee648a2f33" width="1000">
+</p>
+
+---
 
 ## Tabela de Casos de Uso — Sistema de Reservas de Cinema
 
@@ -23,7 +28,10 @@
 | UC012 | Validar Meia-Entrada | Cliente (e/ou Verificador Meia-Entrada) | Valida elegibilidade e aplica desconto de meia-entrada. | Cliente seleciona meia-entrada → informa categoria/documento → sistema valida regras → aplica desconto → registra. (Ocorre durante a reserva/compra.) |
 | UC013 | Aplicar Benefício Fidelidade | Cliente Fidelidade | Aplica regras do programa de fidelidade (ex.: melhores assentos por antecedência; ingresso grátis no mês). | Sistema identifica cliente fidelidade → valida regras/condições → calcula benefício → aplica no total/assentos → registra. (Ocorre durante a reserva/compra.) |
 
+---
 
-## Projeto 1 - Diagrama de Classes ##
+# Projeto 1 - Diagrama de Classes
 
-<img width="3612" height="2803" alt="mermaid-diagram-2026-03-02-221549" src="https://github.com/user-attachments/assets/5e1e33d2-cd26-4284-b40b-8093033a8516" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5e1e33d2-cd26-4284-b40b-8093033a8516" width="900">
+</p>
