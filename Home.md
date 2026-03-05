@@ -33,5 +33,5 @@
 # Projeto 1 - Diagrama de Classes
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5e1e33d2-cd26-4284-b40b-8093033a8516" width="900">
+<img width="4539" height="3288" alt="image" src="https://github.com/user-attachments/assets/f6fd3932-78bc-4d50-8282-f288f48765d5" />
 </p>
