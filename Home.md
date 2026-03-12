@@ -5,9 +5,8 @@
 # Projeto 1 - Diagrama de Casos de Uso
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5c6e81c2-925f-4cde-a084-feee648a2f33" width="1000">
+  <img src="https://github.com/user-attachments/assets/04db873d-ce8c-4e08-b667-5046455c2c4f" width="1000" alt="Diagrama de Casos de Uso">
 </p>
-
 ---
 
 ## Tabela de Casos de Uso — Sistema de Reservas de Cinema
