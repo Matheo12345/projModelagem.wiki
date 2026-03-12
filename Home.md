@@ -33,6 +33,5 @@
 # Projeto 1 - Diagrama de Classes
 
 <p align="center">
-<img width="4539" height="3288" alt="mermaid-diagram-2026-03-04-222614" src="https://github.com/user-attachments/assets/8c9e7eb3-7f72-486d-aef1-9d8386ff40b6" />
-
+  <img src="https://github.com/user-attachments/assets/8c9e7eb3-7f72-486d-aef1-9d8386ff40b6" width="1000">
 </p>
