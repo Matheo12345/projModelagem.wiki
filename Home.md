@@ -49,63 +49,56 @@ Os diagramas de sequencia a seguir detalham as interacoes entre os objetos do si
 
 ### Registrar-se
 
-> Fluxo de criacao de conta de um novo cliente no sistema. O controlador `Registrar` valida os dados, cria a entidade `Cliente` e gera as credenciais de acesso (`Credencial`). Em caso de dados invalidos, retorna mensagem de erro ao cliente.
+<img width="2069" height="1370" alt="image" src="https://github.com/user-attachments/assets/1866cdfb-7012-41a9-95f8-44c51fa87599" />
 
 ---
 
 ### Realizar Login
 
-> Fluxo de autenticacao do cliente. O controlador `Login` busca a credencial pelo e-mail, valida senha e status da conta. Contempla tres cenarios: login bem-sucedido, credenciais invalidas e conta inativa.
+<img width="1664" height="1436" alt="image" src="https://github.com/user-attachments/assets/9d2bf362-9310-436a-99b0-0b7b6a71f9cb" />
 
 ---
 
 ### Consultar Filmes e Sessoes
 
-> Fluxo de consulta do catalogo de filmes e sessoes disponiveis. O cliente consulta os filmes, seleciona um titulo e recebe a lista de sessoes com dados da sala (`Sala`) e do cinema (`Cinema`).
+<img width="3000" height="1110" alt="image" src="https://github.com/user-attachments/assets/2c85cfcd-eb85-4b3f-a789-c0fd55466d4d" />
 
 ---
 
 ### Realizar Reserva de Ingressos
 
-> Fluxo completo de reserva de ingressos. O cliente seleciona sessao e assentos, o sistema ocupa os assentos, calcula o valor total (com possivel meia-entrada e/ou beneficio fidelidade), processa o pagamento e, se autorizado, emite os ingressos digitais. Em caso de recusa do pagamento, os assentos sao liberados e a reserva cancelada.
+<img width="2802" height="3226" alt="image" src="https://github.com/user-attachments/assets/3e54bc9d-9b26-447a-90a1-258cbd45eb47" />
 
 ---
 
 ### Validar Meia-Entrada
 
-> Fluxo de validacao de elegibilidade para meia-entrada. O `VerificadorMeiaEntrada` solicita a validacao da reserva; o sistema obtem os dados do cliente e verifica a elegibilidade. Se elegivel, aplica o desconto; caso contrario, nega a meia-entrada.
+<img width="1970" height="1334" alt="image" src="https://github.com/user-attachments/assets/d8561f87-ad87-4b8f-b5d5-44123a212da4" />
 
 ---
 
 ### Aplicar Beneficio Fidelidade
 
-> Fluxo de aplicacao do beneficio do programa de fidelidade. O `ClienteFidelidade` solicita o beneficio; o sistema obtem os dados de fidelidade do cliente e verifica se esta ativa. Se ativa, aplica o desconto conforme a categoria; caso contrario, retorna erro de fidelidade inativa.
+<img width="1921" height="1432" alt="image" src="https://github.com/user-attachments/assets/c123f8ed-7137-4dca-8d37-281629fbd2b4" />
 
 ---
 
 ### Emitir Ingresso
 
-> Fluxo de emissao do ingresso apos reserva confirmada. O cliente solicita a emissao, o sistema busca o ingresso associado a reserva e o emite no formato escolhido: digital (QR Code) ou impresso.
-
+<img width="1848" height="1334" alt="image" src="https://github.com/user-attachments/assets/a7a4baf5-5704-4cc6-ab55-0a3769d26cd1" />
 ---
 
 ## Modulo do Administrador
 
 ### Cadastrar Filme
 
-> Fluxo de cadastro de filmes pelo administrador. O sistema valida os dados informados (titulo, classificacao, duracao) e cadastra o filme. Inclui tambem o subfluxo de atualizacao via catalogo ANCINE, em que o `ANCINEIntegracao` importa titulos e atualiza o catalogo local.
+<img width="1734" height="1468" alt="image" src="https://github.com/user-attachments/assets/c11c9043-e738-4f56-9a6c-eae56952be9f" />
 
 ---
 
 ### Cadastrar Sala e Agendar Sessao
 
-> Fluxo de criacao de salas e agendamento de sessoes. O administrador cadastra a sala no `Cinema`, que cria a entidade `Sala`. Em seguida, agenda a sessao: o sistema verifica disponibilidade, lista os assentos da sala e cria os registros `AssentoSessao` para cada assento, disponibilizando-os para reserva.
-
----
-
-### Importar Titulos da ANCINE
-
-> Fluxo de importacao de titulos via integracao com a ANCINE. O administrador inicia a importacao; o `ANCINEIntegracao` conecta-se ao sistema externo e envia a lista de titulos ao catalogo local (`Filme`). Para cada titulo importado, o sistema verifica se ja existe e cadastra ou atualiza conforme o caso.
+<img width="3224" height="1700" alt="image" src="https://github.com/user-attachments/assets/277fc82c-4e3d-4de4-a8ee-da6b2237d0bd" />
 
 ---
 
@@ -125,10 +118,10 @@ Os diagramas de sequencia a seguir detalham as interacoes entre os objetos do si
 
 ### Gerar Relatorio Automatico Pos-Sessao
 
-> Fluxo disparado automaticamente pelo `SistemaTimer` ao fim de cada sessao. A `Sessao` encerra o evento, gera o relatorio automatico e aciona `Relatorio` para consolidar os dados (total de ingressos, meia-entrada e renda total), registrando o relatorio pos-sessao.
+<img width="2174" height="1292" alt="image" src="https://github.com/user-attachments/assets/25d628d8-942e-403f-a2cc-f067ff61ebe7" />
 
 ---
 
 ### Enviar Relatorios Obrigatorios a ANCINE
 
-> Fluxo de envio dos relatorios obrigatorios a ANCINE. O administrador solicita o envio; o `ANCINEIntegracao` consolida os dados de sessao, aciona `Relatorio` para gerar e enviar o relatorio a ANCINE, e por fim envia o relatorio obrigatorio registrando a conclusao do envio.
+<img width="2038" height="1386" alt="image" src="https://github.com/user-attachments/assets/6314739c-a016-46a4-a238-b475c3d18325" />
