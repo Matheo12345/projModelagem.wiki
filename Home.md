@@ -45,29 +45,28 @@ Os diagramas de sequencia a seguir detalham as interacoes entre os objetos do si
 
 ---
 
-## Modulo do Cliente
 
-### Registrar-se
+### UC014 – Registrar-se
 
-<img width="2069" height="1370" alt="image" src="https://github.com/user-attachments/assets/1866cdfb-7012-41a9-95f8-44c51fa87599" />
-
----
-
-### Realizar Login
-
-<img width="1664" height="1436" alt="image" src="https://github.com/user-attachments/assets/9d2bf362-9310-436a-99b0-0b7b6a71f9cb" />
+<img width="456" height="370" alt="image" src="https://github.com/user-attachments/assets/fec5b0a9-0f4f-4fec-bfd3-df6e1c44af69" />
 
 ---
 
-### Consultar Filmes e Sessoes
+### UC015 – Realizar Login
 
-<img width="3000" height="1110" alt="image" src="https://github.com/user-attachments/assets/2c85cfcd-eb85-4b3f-a789-c0fd55466d4d" />
+<img width="512" height="446" alt="image" src="https://github.com/user-attachments/assets/e400d5a8-1191-4388-b61e-93836b25fd9b" />
 
 ---
 
-### Realizar Reserva de Ingressos
+### UC008 – Consultar Filmes e Sessões
 
-<img width="2802" height="3226" alt="image" src="https://github.com/user-attachments/assets/3e54bc9d-9b26-447a-90a1-258cbd45eb47" />
+<img width="308" height="344" alt="image" src="https://github.com/user-attachments/assets/f541143a-7de1-46d3-860e-2f89c0772e43" />
+
+---
+
+### UC009 – Realizar Reserva de Ingressos
+
+<img width="354" height="587" alt="image" src="https://github.com/user-attachments/assets/ffdbecef-f920-474b-9657-7a7513b61ed7" />
 
 ---
 
