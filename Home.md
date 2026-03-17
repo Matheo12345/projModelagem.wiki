@@ -66,25 +66,25 @@ Os diagramas de sequencia a seguir detalham as interacoes entre os objetos do si
 
 ### UC009 – Realizar Reserva de Ingressos
 
-<img width="354" height="587" alt="image" src="https://github.com/user-attachments/assets/ffdbecef-f920-474b-9657-7a7513b61ed7" />
+<img width="395" height="650" alt="image" src="https://github.com/user-attachments/assets/7c8db37f-9968-40e5-afa0-d8fcbd9f17db" />
 
 ---
 
-### Validar Meia-Entrada
+UC012 – Validar Meia-Entrada
 
-<img width="1970" height="1334" alt="image" src="https://github.com/user-attachments/assets/d8561f87-ad87-4b8f-b5d5-44123a212da4" />
-
----
-
-### Aplicar Beneficio Fidelidade
-
-<img width="1921" height="1432" alt="image" src="https://github.com/user-attachments/assets/c123f8ed-7137-4dca-8d37-281629fbd2b4" />
+<img width="373" height="522" alt="image" src="https://github.com/user-attachments/assets/eb41ba4d-305e-4b92-bd66-3de572dffcc2" />
 
 ---
 
-### Emitir Ingresso
+### UC013: Aplicar Benefício Fidelidade
 
-<img width="1848" height="1334" alt="image" src="https://github.com/user-attachments/assets/a7a4baf5-5704-4cc6-ab55-0a3769d26cd1" />
+<img width="488" height="476" alt="image" src="https://github.com/user-attachments/assets/59ffa25c-3d13-4016-823d-feea680f4150" />
+
+---
+
+### UC011 – Emitir Ingresso (Digital/Impresso)
+
+<img width="510" height="506" alt="image" src="https://github.com/user-attachments/assets/5385befa-d22a-4426-a520-fa63d488bc4b" />
 ---
 
 ## Modulo do Administrador
