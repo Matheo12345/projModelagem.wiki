@@ -25,9 +25,8 @@
 | UC010 | Verificar Disponibilidade de Assento | Cliente, Sistema | Mostra assentos livres/ocupados da sessão (tempo real). | Ao selecionar a sessão, sistema carrega mapa da sala → consulta ocupação atual → marca assentos disponíveis/ocupados → atualiza conforme seleção do cliente. | **A1:** Atualização em tempo real (outro usuário reservou) → sistema atualiza mapa e bloqueia assento ocupado. |
 | UC011 | Emitir Ingresso (Digital/Impresso) | Sistema, Cliente | Gera o ingresso após confirmação da compra/reserva. | Compra/reserva confirmada → sistema gera identificador/QR → monta ingresso → disponibiliza (digital/impresso) → registra emissão. | **A1:** Reemissão (ex.: cliente perdeu acesso) → sistema valida reserva → reenvia/redisponibiliza ingresso.|
 | UC012 | Validar Meia-Entrada | Cliente (e/ou Verificador Meia-Entrada) | Valida elegibilidade e aplica desconto de meia-entrada. | Cliente seleciona meia-entrada → informa categoria/documento → sistema valida regras → aplica desconto → registra. | **A1:** Documento inválido/não elegível → sistema nega meia → cliente escolhe inteira ou corrige dados.|
-| UC013 | Aplicar Benefício Fidelidade | Cliente Fidelidade | Aplica regras do programa de fidelidade (ex.: melhores assentos por antecedência; ingresso grátis no mês). | Sistema identifica cliente fidelidade → valida regras/condições → calcula benefício → aplica no total/assentos → registra. | **A1:** Cliente não atende condição (ex.: sem antecedência mínima) → sistema não aplica benefício → segue com preço normal. **A2:** Ingresso grátis no mês → sistema zera valor conforme regra → registra uso do benefício. |
-| UC014 | Registrar-se | Cliente, Administrador | Cria uma conta no sistema para permitir acesso às funções do usuário (cliente ou admin). | Seleciona “Registrar-se” → informa dados (nome, e-mail, senha e perfil) → sistema valida dados e duplicidade → cria conta → confirma cadastro. | **A1:** E-mail já cadastrado → sistema informa → sugere login/recuperação. **A2:** Senha fora do padrão → sistema pede ajuste → usuário corrige e reenviar. |
-| UC015 | Realizar Login | Cliente, Administrador | Autentica o usuário e libera acesso às funcionalidades do sistema conforme perfil. | Seleciona “Login” → informa e-mail e senha → sistema valida credenciais → cria sessão → direciona para área do usuário (cliente ou admin). | **A1:** Credenciais inválidas → sistema informa → permite tentar novamente. **A2:** Após 5 tentativas inválidas → sistema bloqueia o usuário → impede novo login → exibe mensagem de bloqueio → orienta contato/admin. |
+| UC013 | Registrar-se | Cliente, Administrador | Cria uma conta no sistema para permitir acesso às funções do usuário (cliente ou admin). | Seleciona “Registrar-se” → informa dados (nome, e-mail, senha e perfil) → sistema valida dados e duplicidade → cria conta → confirma cadastro. | **A1:** E-mail já cadastrado → sistema informa → sugere login/recuperação. **A2:** Senha fora do padrão → sistema pede ajuste → usuário corrige e reenviar. |
+| UC014 | Realizar Login | Cliente, Administrador | Autentica o usuário e libera acesso às funcionalidades do sistema conforme perfil. | Seleciona “Login” → informa e-mail e senha → sistema valida credenciais → cria sessão → direciona para área do usuário (cliente ou admin). | **A1:** Credenciais inválidas → sistema informa → permite tentar novamente. **A2:** Após 5 tentativas inválidas → sistema bloqueia o usuário → impede novo login → exibe mensagem de bloqueio → orienta contato/admin. |
 
 -----
 
@@ -46,13 +45,13 @@ Os diagramas de sequencia a seguir detalham as interacoes entre os objetos do si
 ---
 
 
-### UC014 – Registrar-se
+### UC013 – Registrar-se
 
 <img width="456" height="370" alt="image" src="https://github.com/user-attachments/assets/fec5b0a9-0f4f-4fec-bfd3-df6e1c44af69" />
 
 ---
 
-### UC015 – Realizar Login
+### UC014 – Realizar Login
 
 <img width="512" height="446" alt="image" src="https://github.com/user-attachments/assets/e400d5a8-1191-4388-b61e-93836b25fd9b" />
 
