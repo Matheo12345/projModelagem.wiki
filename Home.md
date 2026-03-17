@@ -36,3 +36,99 @@
 <p align="center">
   <img width="980" height="808" alt="image" src="https://github.com/user-attachments/assets/4a1c1869-d237-45a6-b654-104174699ce1" />
 </p>
+
+---
+
+# Projeto 2 - Diagramas de Sequencia
+
+Os diagramas de sequencia a seguir detalham as interacoes entre os objetos do sistema para cada caso de uso identificado no Diagrama de Casos de Uso.
+
+---
+
+## Modulo do Cliente
+
+### Registrar-se
+
+> Fluxo de criacao de conta de um novo cliente no sistema. O controlador `Registrar` valida os dados, cria a entidade `Cliente` e gera as credenciais de acesso (`Credencial`). Em caso de dados invalidos, retorna mensagem de erro ao cliente.
+
+---
+
+### Realizar Login
+
+> Fluxo de autenticacao do cliente. O controlador `Login` busca a credencial pelo e-mail, valida senha e status da conta. Contempla tres cenarios: login bem-sucedido, credenciais invalidas e conta inativa.
+
+---
+
+### Consultar Filmes e Sessoes
+
+> Fluxo de consulta do catalogo de filmes e sessoes disponiveis. O cliente consulta os filmes, seleciona um titulo e recebe a lista de sessoes com dados da sala (`Sala`) e do cinema (`Cinema`).
+
+---
+
+### Realizar Reserva de Ingressos
+
+> Fluxo completo de reserva de ingressos. O cliente seleciona sessao e assentos, o sistema ocupa os assentos, calcula o valor total (com possivel meia-entrada e/ou beneficio fidelidade), processa o pagamento e, se autorizado, emite os ingressos digitais. Em caso de recusa do pagamento, os assentos sao liberados e a reserva cancelada.
+
+---
+
+### Validar Meia-Entrada
+
+> Fluxo de validacao de elegibilidade para meia-entrada. O `VerificadorMeiaEntrada` solicita a validacao da reserva; o sistema obtem os dados do cliente e verifica a elegibilidade. Se elegivel, aplica o desconto; caso contrario, nega a meia-entrada.
+
+---
+
+### Aplicar Beneficio Fidelidade
+
+> Fluxo de aplicacao do beneficio do programa de fidelidade. O `ClienteFidelidade` solicita o beneficio; o sistema obtem os dados de fidelidade do cliente e verifica se esta ativa. Se ativa, aplica o desconto conforme a categoria; caso contrario, retorna erro de fidelidade inativa.
+
+---
+
+### Emitir Ingresso
+
+> Fluxo de emissao do ingresso apos reserva confirmada. O cliente solicita a emissao, o sistema busca o ingresso associado a reserva e o emite no formato escolhido: digital (QR Code) ou impresso.
+
+---
+
+## Modulo do Administrador
+
+### Cadastrar Filme
+
+> Fluxo de cadastro de filmes pelo administrador. O sistema valida os dados informados (titulo, classificacao, duracao) e cadastra o filme. Inclui tambem o subfluxo de atualizacao via catalogo ANCINE, em que o `ANCINEIntegracao` importa titulos e atualiza o catalogo local.
+
+---
+
+### Cadastrar Sala e Agendar Sessao
+
+> Fluxo de criacao de salas e agendamento de sessoes. O administrador cadastra a sala no `Cinema`, que cria a entidade `Sala`. Em seguida, agenda a sessao: o sistema verifica disponibilidade, lista os assentos da sala e cria os registros `AssentoSessao` para cada assento, disponibilizando-os para reserva.
+
+---
+
+### Importar Titulos da ANCINE
+
+> Fluxo de importacao de titulos via integracao com a ANCINE. O administrador inicia a importacao; o `ANCINEIntegracao` conecta-se ao sistema externo e envia a lista de titulos ao catalogo local (`Filme`). Para cada titulo importado, o sistema verifica se ja existe e cadastra ou atualiza conforme o caso.
+
+---
+
+### Gerar Relatorio Gerencial
+
+> Fluxo de geracao de relatorio gerencial sob demanda. O administrador informa tipo e periodo; o sistema busca dados de sessoes e reservas, consolida os indicadores (periodo, renda total etc.) e exporta o relatorio no formato desejado.
+
+---
+
+### Consultar Historico de Vendas
+
+> Fluxo de consulta ao historico de vendas. O administrador informa os filtros (periodo e sessao); o sistema obtem os dados da sessao, do pagamento e dos ingressos associados a reserva, consolidando o historico de vendas.
+
+---
+
+## Modulo do Sistema (Automatico)
+
+### Gerar Relatorio Automatico Pos-Sessao
+
+> Fluxo disparado automaticamente pelo `SistemaTimer` ao fim de cada sessao. A `Sessao` encerra o evento, gera o relatorio automatico e aciona `Relatorio` para consolidar os dados (total de ingressos, meia-entrada e renda total), registrando o relatorio pos-sessao.
+
+---
+
+### Enviar Relatorios Obrigatorios a ANCINE
+
+> Fluxo de envio dos relatorios obrigatorios a ANCINE. O administrador solicita o envio; o `ANCINEIntegracao` consolida os dados de sessao, aciona `Relatorio` para gerar e enviar o relatorio a ANCINE, e por fim envia o relatorio obrigatorio registrando a conclusao do envio.
