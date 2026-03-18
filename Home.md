@@ -103,13 +103,13 @@ Os diagramas de sequencia a seguir detalham as interações entre os objetos do 
 
 ### Gerar Relatório Gerencial
 
-> Fluxo de geração de relatório gerencial sob demanda. O administrador informa tipo e período; o sistema busca dados de sessões e reservas, consolida os indicadores (período, renda total etc.) e exporta o relatório no formato desejado.
+<img width="2312" height="1366" alt="image" src="https://github.com/user-attachments/assets/057c1e26-0abd-4ccb-9b40-a0ece1b02313" />
 
 ---
 
 ### Consultar Histórico de Vendas
 
-> Fluxo de consulta ao histórico de vendas. O administrador informa os filtros (período e sessão); o sistema obtém os dados da sessão, do pagamento e dos ingressos associados à reserva, consolidando o histórico de vendas.
+<img width="2804" height="1402" alt="image" src="https://github.com/user-attachments/assets/d32c4f27-1bea-4726-953c-f45d58169c47" />
 
 ---
 
