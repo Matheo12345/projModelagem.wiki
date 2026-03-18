@@ -103,13 +103,13 @@ Os diagramas de sequencia a seguir detalham as interações entre os objetos do 
 
 ### Gerar Relatório Gerencial
 
-<img width="2312" height="1366" alt="image" src="https://github.com/user-attachments/assets/057c1e26-0abd-4ccb-9b40-a0ece1b02313" />
+<img width="2312" alt="image" src="https://github.com/user-attachments/assets/057c1e26-0abd-4ccb-9b40-a0ece1b02313" />
 
 ---
 
 ### Consultar Histórico de Vendas
 
-<img width="2804" height="1402" alt="image" src="https://github.com/user-attachments/assets/d32c4f27-1bea-4726-953c-f45d58169c47" />
+<img width="2804" alt="image" src="https://github.com/user-attachments/assets/d32c4f27-1bea-4726-953c-f45d58169c47" />
 
 ---
 
