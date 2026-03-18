@@ -1,4 +1,4 @@
-# Proj-modelagem-de-software
+﻿# Proj-modelagem-de-software
 
 ---
 
@@ -34,93 +34,93 @@
 # Projeto 1 - Diagrama de Classes
 
 <p align="center">
-  <img width="980" height="808" alt="image" src="https://github.com/user-attachments/assets/4a1c1869-d237-45a6-b654-104174699ce1" />
+  <img width="980" alt="image" src="https://github.com/user-attachments/assets/4a1c1869-d237-45a6-b654-104174699ce1" />
 </p>
 
 ---
 
-# Projeto 2 - Diagramas de Sequencia
+# Projeto 2 - Diagramas de Sequência
 
-Os diagramas de sequencia a seguir detalham as interacoes entre os objetos do sistema para cada caso de uso identificado no Diagrama de Casos de Uso.
+Os diagramas de sequencia a seguir detalham as interações entre os objetos do sistema para cada caso de uso identificado no Diagrama de Casos de Uso.
 
 ---
 
 
 ### UC014 – Registrar-se
 
-<img width="456" height="370" alt="image" src="https://github.com/user-attachments/assets/fec5b0a9-0f4f-4fec-bfd3-df6e1c44af69" />
+<img width="456" alt="image" src="https://github.com/user-attachments/assets/fec5b0a9-0f4f-4fec-bfd3-df6e1c44af69" />
 
 ---
 
 ### UC015 – Realizar Login
 
-<img width="512" height="446" alt="image" src="https://github.com/user-attachments/assets/e400d5a8-1191-4388-b61e-93836b25fd9b" />
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/e400d5a8-1191-4388-b61e-93836b25fd9b" />
 
 ---
 
 ### UC008 – Consultar Filmes e Sessões
 
-<img width="308" height="344" alt="image" src="https://github.com/user-attachments/assets/f541143a-7de1-46d3-860e-2f89c0772e43" />
+<img width="308" alt="image" src="https://github.com/user-attachments/assets/f541143a-7de1-46d3-860e-2f89c0772e43" />
 
 ---
 
 ### UC009 – Realizar Reserva de Ingressos
 
-<img width="395" height="650" alt="image" src="https://github.com/user-attachments/assets/7c8db37f-9968-40e5-afa0-d8fcbd9f17db" />
+<img width="395" alt="image" src="https://github.com/user-attachments/assets/7c8db37f-9968-40e5-afa0-d8fcbd9f17db" />
 
 ---
 
-UC012 – Validar Meia-Entrada
+### UC012 – Validar Meia-Entrada
 
-<img width="373" height="522" alt="image" src="https://github.com/user-attachments/assets/eb41ba4d-305e-4b92-bd66-3de572dffcc2" />
+<img width="373" alt="image" src="https://github.com/user-attachments/assets/eb41ba4d-305e-4b92-bd66-3de572dffcc2" />
 
 ---
 
 ### UC013: Aplicar Benefício Fidelidade
 
-<img width="488" height="476" alt="image" src="https://github.com/user-attachments/assets/59ffa25c-3d13-4016-823d-feea680f4150" />
+<img width="488" alt="image" src="https://github.com/user-attachments/assets/59ffa25c-3d13-4016-823d-feea680f4150" />
 
 ---
 
 ### UC011 – Emitir Ingresso (Digital/Impresso)
 
-<img width="510" height="506" alt="image" src="https://github.com/user-attachments/assets/5385befa-d22a-4426-a520-fa63d488bc4b" />
+<img width="510" alt="image" src="https://github.com/user-attachments/assets/5385befa-d22a-4426-a520-fa63d488bc4b" />
 ---
 
-## Modulo do Administrador
+## Módulo do Administrador
 
 ### Cadastrar Filme
 
-<img width="1734" height="1468" alt="image" src="https://github.com/user-attachments/assets/c11c9043-e738-4f56-9a6c-eae56952be9f" />
+<img width="1734" alt="image" src="https://github.com/user-attachments/assets/c11c9043-e738-4f56-9a6c-eae56952be9f" />
 
 ---
 
-### Cadastrar Sala e Agendar Sessao
+### Cadastrar Sala e Agendar Sessão
 
-<img width="3224" height="1700" alt="image" src="https://github.com/user-attachments/assets/277fc82c-4e3d-4de4-a8ee-da6b2237d0bd" />
-
----
-
-### Gerar Relatorio Gerencial
-
-> Fluxo de geracao de relatorio gerencial sob demanda. O administrador informa tipo e periodo; o sistema busca dados de sessoes e reservas, consolida os indicadores (periodo, renda total etc.) e exporta o relatorio no formato desejado.
+<img width="3224" alt="image" src="https://github.com/user-attachments/assets/277fc82c-4e3d-4de4-a8ee-da6b2237d0bd" />
 
 ---
 
-### Consultar Historico de Vendas
+### Gerar Relatório Gerencial
 
-> Fluxo de consulta ao historico de vendas. O administrador informa os filtros (periodo e sessao); o sistema obtem os dados da sessao, do pagamento e dos ingressos associados a reserva, consolidando o historico de vendas.
-
----
-
-## Modulo do Sistema (Automatico)
-
-### Gerar Relatorio Automatico Pos-Sessao
-
-<img width="2174" height="1292" alt="image" src="https://github.com/user-attachments/assets/25d628d8-942e-403f-a2cc-f067ff61ebe7" />
+> Fluxo de geração de relatório gerencial sob demanda. O administrador informa tipo e período; o sistema busca dados de sessões e reservas, consolida os indicadores (período, renda total etc.) e exporta o relatório no formato desejado.
 
 ---
 
-### Enviar Relatorios Obrigatorios a ANCINE
+### Consultar Histórico de Vendas
 
-<img width="2038" height="1386" alt="image" src="https://github.com/user-attachments/assets/6314739c-a016-46a4-a238-b475c3d18325" />
+> Fluxo de consulta ao histórico de vendas. O administrador informa os filtros (período e sessão); o sistema obtém os dados da sessão, do pagamento e dos ingressos associados à reserva, consolidando o histórico de vendas.
+
+---
+
+## Módulo do Sistema (Automático)
+
+### Gerar Relatório Automático Pós-Sessão
+
+<img width="2174" alt="image" src="https://github.com/user-attachments/assets/25d628d8-942e-403f-a2cc-f067ff61ebe7" />
+
+---
+
+### Enviar Relatórios Obrigatórios à ANCINE
+
+<img width="2038" alt="image" src="https://github.com/user-attachments/assets/6314739c-a016-46a4-a238-b475c3d18325" />
