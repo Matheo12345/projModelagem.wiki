@@ -140,3 +140,14 @@ Os diagramas de sequencia a seguir detalham as interações entre os objetos do 
 ### UC007 - Enviar Relatórios Obrigatórios à ANCINE
 
 <img width="2038" alt="image" src="https://github.com/user-attachments/assets/6314739c-a016-46a4-a238-b475c3d18325" />
+
+---
+
+### UC003 – Importar títulos da ANCINE
+
+
+
+---
+
+### UC010 – Verificar disponibilidade do assento 
+---
