@@ -145,9 +145,12 @@ Os diagramas de sequencia a seguir detalham as interações entre os objetos do 
 
 ### UC003 – Importar títulos da ANCINE
 
+<img width="2537" alt="mermaid-diagram-2026-03-18-215830" src="https://github.com/user-attachments/assets/93496686-b9d1-4901-8532-976af9ccde09" />
 
 
 ---
 
 ### UC010 – Verificar disponibilidade do assento 
 ---
+
+<img width="2537" alt="mermaid-diagram-2026-03-18-215830" src="https://github.com/user-attachments/assets/983e2204-e41c-4e56-b68d-923cd0d7255c" />
