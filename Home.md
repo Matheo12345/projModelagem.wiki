@@ -153,4 +153,4 @@ Os diagramas de sequencia a seguir detalham as interações entre os objetos do 
 ### UC010 – Verificar disponibilidade do assento 
 ---
 
-<img width="2537" alt="mermaid-diagram-2026-03-18-215830" src="https://github.com/user-attachments/assets/983e2204-e41c-4e56-b68d-923cd0d7255c" />
+<img width="3580" alt="image" src="https://github.com/user-attachments/assets/f5457fec-c634-41f7-b3f4-eed68706d5df" />
