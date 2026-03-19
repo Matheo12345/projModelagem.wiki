@@ -50,11 +50,17 @@ Os diagramas de sequencia a seguir detalham as interações entre os objetos do 
 
 <img width="456" alt="image" src="https://github.com/user-attachments/assets/fec5b0a9-0f4f-4fec-bfd3-df6e1c44af69" />
 
+<img width="2354" alt="image" src="https://github.com/user-attachments/assets/69d2c6d2-3b77-4245-bd76-b783b6bf6b19" />
+
+
 ---
 
 ### UC015 – Realizar Login
 
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/e400d5a8-1191-4388-b61e-93836b25fd9b" />
+
+<img width="1886" alt="image" src="https://github.com/user-attachments/assets/8721cbe6-0617-4aee-9875-3fa202261385" />
+
 
 ---
 
@@ -62,11 +68,17 @@ Os diagramas de sequencia a seguir detalham as interações entre os objetos do 
 
 <img width="308" alt="image" src="https://github.com/user-attachments/assets/f541143a-7de1-46d3-860e-2f89c0772e43" />
 
+<img width="3090" alt="image" src="https://github.com/user-attachments/assets/0eff50ff-facb-49cb-a814-bf3fece70935" />
+
+
 ---
 
 ### UC009 – Realizar Reserva de Ingressos
 
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/7c8db37f-9968-40e5-afa0-d8fcbd9f17db" />
+
+<img width="2976" alt="image" src="https://github.com/user-attachments/assets/2f7acb80-c57b-419a-9b14-e9019e1c57c4" />
+
 
 ---
 
@@ -74,17 +86,26 @@ Os diagramas de sequencia a seguir detalham as interações entre os objetos do 
 
 <img width="373" alt="image" src="https://github.com/user-attachments/assets/eb41ba4d-305e-4b92-bd66-3de572dffcc2" />
 
+<img width="2206" alt="image" src="https://github.com/user-attachments/assets/c700cca2-e81a-42ea-998b-5c9f4ef179a0" />
+
+
 ---
 
 ### UC013: Aplicar Benefício Fidelidade
 
 <img width="488" alt="image" src="https://github.com/user-attachments/assets/59ffa25c-3d13-4016-823d-feea680f4150" />
 
+<img width="2188" alt="image" src="https://github.com/user-attachments/assets/7dab4ce1-739f-4f55-87ae-5dbb479ede4f" />
+
+
 ---
 
 ### UC011 – Emitir Ingresso (Digital/Impresso)
 
 <img width="510" alt="image" src="https://github.com/user-attachments/assets/5385befa-d22a-4426-a520-fa63d488bc4b" />
+
+<img width="1824" alt="image" src="https://github.com/user-attachments/assets/9226bb50-f030-4cf7-9e6a-a5005607b4d3" />
+
 ---
 
 ## Módulo do Administrador
