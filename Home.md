@@ -154,3 +154,32 @@ Os diagramas de sequencia a seguir detalham as interações entre os objetos do 
 ---
 
 <img width="3580" alt="image" src="https://github.com/user-attachments/assets/f5457fec-c634-41f7-b3f4-eed68706d5df" />
+
+
+# Projeto 1 - Diagrama de Estados
+
+## 1. Reserva
+
+<img width="301" height="437" alt="image" src="https://github.com/user-attachments/assets/dc2a6912-8439-4b74-b891-71d40bb1ea75" />
+
+
+## 2. Sessão
+
+<img width="587" height="582" alt="image" src="https://github.com/user-attachments/assets/299d95f2-6d88-4aa3-9520-7928d18f96cc" />
+
+## 3. Assento da Sessão
+
+<img width="320" height="541" alt="image" src="https://github.com/user-attachments/assets/6110bd39-e8b6-4410-aa70-31c85a46bb66" />
+
+## 4. Ingresso
+
+<img width="215" height="425" alt="image" src="https://github.com/user-attachments/assets/dcd12a3d-646c-4fc7-87a7-24851a8cc8cc" />
+
+## 5. Relatório
+
+<img width="316" height="420" alt="image" src="https://github.com/user-attachments/assets/a7410fe1-7059-4f73-9e2f-d7c7e19698a1" />
+
+## 6. Usuário / Credencial
+
+<img width="519" height="361" alt="image" src="https://github.com/user-attachments/assets/a807cfc5-2ed4-49a9-a33b-115cde23666a" />
+
