@@ -183,3 +183,131 @@ Os diagramas de sequencia a seguir detalham as interações entre os objetos do 
 
 <img width="519" height="361" alt="image" src="https://github.com/user-attachments/assets/a807cfc5-2ed4-49a9-a33b-115cde23666a" />
 
+---
+
+---
+# Projeto 3 - Diagramas de Atividade
+
+Os diagramas de atividade a seguir modelam o fluxo de controle de cada caso de uso identificado no Diagrama de Casos de Uso.
+
+---
+
+### UC001 – Manter Sessões e Salas
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNptUL1OwzAQ3nmKG1upFTtDUZq_dmEJE1aGa-yoV9kx2A4MDQ-DGJh4irwYzqUChno63fdz3-dW27fmiC7AY3YD8VULse_G74ZsvYT1egOJSBrlPToYP5xCQGmoq5mbMGF7Tsav8dPev_NyOy2HUjnVNRRVFWocIBUpSvTBxc0t5JJCHHyE6uuieDFaDpBd1c3oHbSkjVqxzwqO1sWEMTc7ppxt7pTxnJ9T27WaggWpftlge9Zf0uccpCIzQCEq8kEZhIO2L70inIivaFQXLkcKNi5FMv0J4Kn3AUGitH7Gy38hZucHbrUT1eTkQMFzf9DU_JWahTsWPi1EQaZe_gAAk4br" alt="Diagrama de Atividade – Manter Sessões e Salas">
+</p>
+
+---
+
+### UC002 – Manter Filmes
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNplkE1uwyAQhfc9xSyTRa7Qivgn8Saq5K6KvCCGJCMBE2HkSIl7mKqLrnoKX6wYGtVVWT0N37z34KDp0p6E8_CSP0A49YJXdvxqkZolrFaPwDjbO3TQCj--azoSSAUH1EZ1TdxgEVvf2Pg5ftDTWxyup-GQORRugIw_O6Vse1IOpJDUgSSw1FPyaWYbhUQ_reQ8qV_-H1pZ4bGf4ILf9ZzKYq_ylkeHPpTHIH765eky6iLq1wUv0TTLOCpjwi68Z4ANr7HzyggQZ7JehJ8w5-CI9u6Z8jbRZsuZNGihJefwqFL_BGxnmSmgRjNAxWuhp-4Bxi5E4B41Xv8-pkodvwFy-oXp" alt="Diagrama de Atividade – Manter Filmes">
+</p>
+
+---
+
+### UC003 – Importar Títulos da ANCINE
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNpNkL1uwjAQx_c-xY0glRfoQJXwmYWhYSJiuMYHWLJz1HZSqaQPU3Vg4inyYj0cKsVT5P_XLz4Y_ixP6AJs508gJx8VWdXdSs37MUwmU0iKRFldgWejSx0QtD2zC9hdu1_ex0wSjWmRax_IIpRc-dqI1ZNrdHdlSDazbLPo3Wl0zy75v6i0P7NsNmRev6Nldre0GxloYV680VGKHTo4oDlh3zKPLQuBPbCzouGdstcWUVtetlQFUSpu0MonPdqXsT3XtoV0cNHP7UbFUtv9eMARnSvBKOmdHBA0aLSSYiNYCIogdLdQG_b9_CrOrwfcBBhqCX3d_0EbS16goMTQ_Rg-Pl5xHWPZIOYoPqPiF1AY8BlkLtRe6j5qrIIwKOqzWczu_gAsa5ZG" alt="Diagrama de Atividade – Importar Títulos da ANCINE">
+</p>
+
+---
+
+### UC004 – Gerar Relatórios Gerenciais
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNpNkM1OAjEUhfc-xV1KAi_AQgMzw3-MyRgXNrO4TAvUtL3YzggRfBjjmpWPMC9maQeliyY9Pef0u10p2pUbtBU8pTfgV37LpqY5lZKKDvR6dzBguVDCnw1aWElVWXJ92ArbnIhT9yxp0QWHCv0unGu-qQhVg5Afsly6SmiEZe1KBI6cHHCCjZebHyvL1j4M9uQwab6i6f4z6MlZPz742iOkLNvLpbSghXG4Frrvn9TRHlvS0JKxAdfSAL7WrsILdnRkcayr7lzqI4xYgqqslZ9SGi5LX2lFGxmFyJiNhfXXVigM5C34ONxODtl-S7ZC23JPrrinF-7_LBiEyp-KK3MAmbXs7vLtsCKrsSJ4TEdANST5cwzNwsPzvw9eezxA-1bL9xZtHhwLlkq3JeMJlPzwE3DaGUXIo2kaTC-3bCR10QnSIkq_nYurJw" alt="Diagrama de Atividade – Gerar Relatórios Gerenciais">
+</p>
+
+---
+
+### UC005 – Consultar Histórico de Vendas
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNpVkD1uwzAMhfeegmMCOBfI0MKJ46BLF3eK4YG26YaAfgJJdgvEPU3nniIXKy0bbapFEPn0-D12yr43Z3QBXrMHkFOsymdz-27YVmvYbB4hlXdnnUYHHavgrIeWoO59g1X8kUbZrizYB9IISm6EgUyLHggceXID-lm8i-L9NZ-sxPJiHQS-2KfP2N5P7bFgPUJWFqRIOAzOki1oYkyATSB2CLYXoJYUt9jS7J5F98MviqOOzUL0RnoWHaIov6a1YydZAqozxVC9Xrj_0bzcvuwIeazkf3zH8vDB9Z3DFtB7MsH6BAZUVoIn0vSNnWqyCYEI_bKHY4Q4rcqcdbW-856nnX4AMPKBeQ" alt="Diagrama de Atividade – Consultar Histórico de Vendas">
+</p>
+
+---
+
+### UC006 – Gerar Relatório Automático Pós-Sessão
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNplULtSw0AM7PkKlUnhX4BJnDiPgoKk4iaFuJMTzfh8zN05MCR8DENBRcUn-MeQzx7IgCqNtLvaVVm5J31AH2E7uwKpzUit6vZTs9uNIcuuYaK2bMmDoUg6IpRswSAECqF9d7tEmiTkVOWuDq5igx6OVBsMQOApkD9K-5c0TaT89ENqP2QHD2Sz0GgyMrl5Tci8Q55vZXuGmbqjPYfo5UaJ1QF7sVkSm6vJvrvroXZHhEh1xMjSkQwil6xlhcZy3bPmiXU_UgXb3fji1obtGYrTpvcLjy6EhodMg6niwtRCLagz5KnC2H55dvAiAzMkLX41lyrHSjeVgKOLyN2HLDFmYlUIQ5pl8rX6r4pNdLZ9i6wH6UVCri-eQs-km_TKHrHqEalf93m_AWGmpKw" alt="Diagrama de Atividade – Gerar Relatório Automático Pós-Sessão">
+</p>
+
+---
+
+### UC007 – Enviar Relatórios Obrigatórios à ANCINE
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNpNkD1Sw0AMRntOoTIpcgUYxz9JClxgqnhSCFsJYmzLyGtTxJyGgoqKI_hiKGsKb7e7T5-edK7ko3hFdfAc3YGdbJUfmumnYDmtYbO5hyDPuHNUI7RKLSpCiaV0QID63vMgUAooVeimX7UqnxL40m0eNwOjAgp0pANP3wJBGh7SeMa2Hguv8xtgQewQyIrk4dMT4Y0Y0-lLRojyJ7qYi1piLc63Rmv9RhZsxJwZ-cw4f8TGkS7MoJBaoKWmJPuZ4djDyTUUVb6w2lRK5KX_BRIvkHE9QrB4mI2Oqzzh-rReqHpyZ6YFvVj7zqHrb8tqVZwUUpkzmUlzZq1xob3zJvvFiEpOtDHj286xL9mujDO99_TxD-1Wkbc" alt="Diagrama de Atividade – Enviar Relatórios Obrigatórios à ANCINE">
+</p>
+
+---
+
+### UC008 – Consultar Filmes e Sessões
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNpFjzFuwzAMRfeegmMCJBfo0MCxYyBLFmeq4IGxmJaBLLmmjBaNe5psBTr2BL5YFdlJBU76n-9_Ho17r16x9bDPHiC8Yqa2dvip2JVzWC6fIFGpYbKeoCF561gQjmxqkjL6k2han5PGcIXtVfOtk9VXVNdXtS-47iFVBRkKXPvveoSX4dtS6xag0SO4DgQNjuQ0kjNVsHiqEdB3aPgTwYQPBE1TDyAQEhl-b5XG0N1wcT2MR2URtblfIrcm4-bFBZrQCfUUvYn-_B5NH3wg0CyNs3xgwxpDfBgUCUA3Bedx7Xmmcq7L-R8slnEz" alt="Diagrama de Atividade – Consultar Filmes e Sessões">
+</p>
+
+---
+
+### UC009 – Realizar Reserva de Ingressos
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNpdUrtug0AQ7PMVW9oFUuz0iTA2Nn5EkeykMKI4wWKfdHDojjiFydekSJWv8I9l2XMICdXqdmZnZpdc6bf0KEwNu-kN0LcdxFF5-UqlTobgeffgx4GSWNYIFhXSeymosvbyoRNm-AybxFtpaywEpMIYPAgoRCUgQxDWEl1bh54wOuiGok21OnYoBwoYND377hEyaStNrk6oHt4ZMW0RzSOZaGDWSQuFpiYHbrabNXOCPdZWFg2EFDPXphAGalnp1qgsD4aCXT2EzJufd_-6VwNzHrVBKTzSMiITDSzi5-B2NAYPXoSSGY3m_sz1kx4vlBm2iAwbiJh1Ryy_UpK2BxMsMecbwC-wT48onTSkuIyfjKYlHV6lgVQXUBm8fGoo22TKURYcZHUOdJlLDkw50JzENUnk-lwve_Wqt-L9aBCHsiCPVy5duUxRtbGGPTSvdt3dg_4Dqoz4YTlDaxbZcOwRjZwVsib70Z_1bxi0H7NuMvwGgH3TlA" alt="Diagrama de Atividade – Realizar Reserva de Ingressos">
+</p>
+
+---
+
+### UC010 – Verificar Disponibilidade de Assento
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNpVUD1OwzAU3jnFG9shVwA1fy0DMIQJK8PDMWDJzgt2XBCEwyAGxMApcjFe7aiAJ8v-_u8MPckHdCNclyfAp1mJ837-lpraNWTZKWxEYbTqRwVeGcXvPfLN-_mD2sjYRFguGu1HZREkOqfuESwOCB2D0WBC5hFZiIJ6H8yIDkiGAedP1gIcAxroyAN6z37kE6mIpFJcoGPl4ydIsgSd9gNx3L0yQCHJdUuuMhIrUT3rW-1SHCSQqU3CVBFTv16F0REEH-Z3pwmc8srtWXBxgy44PEyAcYQY-OwtKtQHhanRdoLtcYLYRb8sGygL_DocZNEk32303Ync0GNQv7UYIucvm_0rsktF_thdsv8ENytRa9uufwC5Kpc-" alt="Diagrama de Atividade – Verificar Disponibilidade de Assento">
+</p>
+
+---
+
+### UC011 – Emitir Ingresso
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNpNUEtOwzAQ3XOKWbaLXgHU5tOmFUikFQusLEzstCMlnsgJBZFwGMSaU_RiTOx-4tXI7zNvXlHSR36QtoVdeAf8thORmNNfjpRNYTa7h3m3w5pAadAVNs3plx6-HXM-wP0THeUV6WEhAqpqK4HewepGW0ZzMgXaSiqZjYSpvqkC8SJLVNJeNfoTm1abVntJ4KKEXXqGj6efgX9OEvokziri-AXxNgvaWgJJkJd4c4qc0-tExFhl05F8i1UPsVhqy1JUrMACc6mIjeA5hYDU2WLhLGI3x25eikcy7aAze76gIU9cOnDVxUOe9tLbyq0LcY-tLHtIRIhNTQbfsMSvkQcoT8lGqoS7HbAe1iIyR2R6Lblt9P_cgGcnbvNGpHrPPQ4XXcr2-Nrjbt74Rv4B9JOmCg" alt="Diagrama de Atividade – Emitir Ingresso">
+</p>
+
+---
+
+### UC012 – Validar Meia-Entrada
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNptkLFSwlAQRXu_YksoMmNjqwOEAI2FWJlJsb4scZ0ky-yLWBA_xrGw4ivyY25eACl41Zuds_fevZtSPt0bagPP8Q3YW4_SVd0dHEs2hii6h0k6K5nqhsBTSTavESpijGymmGMW1iaBndruRrRCBYcNFaKMQJCL-6gMl4GdBnaWrtk3VCHssOQcQalQ9JATmE_Br9xPcxp2ZmEn3scnKdh13wYIDHh32FH58BXYuGfbx-5HWpifXWoqrgWfB-FkfzoyJ0_vCE5UuWAFiyD-KJwE4TVXLUwvBoPT4tyTbBuErShwXSh5L_ZpiPV4_iI4vozShKtsfJE4CC_TybZkZw1aEif9pdbI3W0QdP8lLoPKKn2yqrzdo8cau19LMyCrwegP84qbjg" alt="Diagrama de Atividade – Validar Meia-Entrada">
+</p>
+
+---
+
+### UC013 – Aplicar Benefício Fidelidade
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNpdkc1Og0AQx-8-xRzbQ19B0--SGGOk8dANhykMOAnskl2qh-K7aDw0MfHoE-yLOSxEiVyYLL__xyx5aV7SJ7QN7FdXIE88UZH2XymbZAqz2TXMVcyuoQqBM9IN55wipCXLTJDLWckZZpQE9TxIFuoRu1MLlgqLDghSozP2F_9NDjIDtTXyocJetQiq5Xk5uGJDOiPwb26su3kN8LKD2zv_YVpYqe4NWJdSysKRNOV994Cugu9a3VvjHBUntuJXSTj5iwFtbIVlT64DeZioDVfJdJQTc9XC5rzn2oBU-ksY2mwCFenCknMGCuvfG3biDZX_dC1s1YGsVHvG0thucx7QZCSPqZRGYRNZP-UaM-zSUFrrxojNTt3yMRhhGoJ-QRklC-vhKrdhkUg9UCF_rROchBbq_93sejDMUb_9DzsCsQo" alt="Diagrama de Atividade – Aplicar Benefício Fidelidade">
+</p>
+
+---
+
+### UC014 – Registrar-se
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNpNkD1ug0AQhfucYkpbMhdIkcj_P0UUhaTJysVoGfBYsGMNkBR2DmOlSJVTcLEsC7GgQcD39nu8NJdPe0Ct4HVxB_6KR2brml_Lsh9DFD3A1MSUk392qPBCGZeVokYl7QM_DdDMPCuRswdSSDCR8h6cFDQBigrkfAIluQMCwYk05byLzkJ0fl4GBo7NFSwm2J6fyONXYOYtc4m5uMDCxN5NBQK7VNTfk_qUs2Uv7MsswolLE9cZKSvkkrEDqUHJ1l6NzU_zLZAQWHEVdqFlCL2PzIqL_XhgffLsBVbnOHTHipwPosAJE_Wf-oarAbu-VSylbVb52LH2b1plmKBTroNyY97Kurkqi6-jyhn5gdoZP7jnNoFbDTxhie1NY5Vx-C_bENiZubiU_UT6v6i0xete17G77r__AAVtpOY" alt="Diagrama de Atividade – Registrar-se">
+</p>
+
+---
+
+### UC015 – Realizar Login
+
+<p align="center">
+  <img src="https://kroki.io/mermaid/svg/eNp1ks1OwzAMx-88hY_ssCNX0NZ9f4EoJ6IessbbLDUNJO1AWnmYiTNP0RfDSTdWgeglaf3z3_bf3WTmLd1JW8DT4Ar4ia_FNK-_UjJJB7rdW-iJGDPk91xaWJgt5UkAeyHaZ3pjrOYYdrWkDBAc5jvZQP0ARSImV6CWsJcZKQmpRYV5SpJcw0WBGxyiSwD29dHD7u4jIAOPVKv601Qw5KqsoTEvuHBq-FDGgkIo_KeC9vIkPAzCo8MNmBK0l70QQPmvGqNQIyZdwVj0M_NaIuuXrqyPlg0JzDgoTsTwndZkgXtwcovaF1-HjDM4CeBU3Ftq9VkYPjVIpc9GTgP3fC1GpJNOq49m1lnLYWuNr_PHvlmzi5ZPYYa5iCxxnkPnWAtk6YenVKrTeuYhb3F4QLvh1SnzM-vJkEUQizI_AVawFI-oyJ7_hhdpJTCO0qemDZW0Ent-Sl699eupYPVvesuOZWNHuK-a-zc3KtlG" alt="Diagrama de Atividade – Realizar Login">
+</p>
+
+---
