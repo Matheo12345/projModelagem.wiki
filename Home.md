@@ -312,10 +312,6 @@ Os diagramas de atividade a seguir modelam o fluxo de controle de cada caso de u
 
 ---
 
-##Diagrama de atividades
 
-<img width="1063" height="1058" alt="image" src="https://github.com/user-attachments/assets/94c1873e-485c-436b-b044-a10d47ab2361" />
-<img width="866" height="1119" alt="image" src="https://github.com/user-attachments/assets/06cb2f03-9bf5-4585-9105-c7a78240a446" />
-<img width="1023" height="1102" alt="image" src="https://github.com/user-attachments/assets/832ea11d-d08e-4c7d-a94a-513323f513fa" />
 
 
